@@ -1,7 +1,8 @@
 {
   "name": "be-caught-in-one-s-own-trap",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "一个基于Three.js的情感意象3D交互体验应用",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,5 +12,13 @@
   "devDependencies": {
     "typescript": "~5.8.3",
     "vite": "^7.0.0"
-  }
+  },
+  "dependencies": {
+    "@types/three": "^0.178.0",
+    "gsap": "^3.13.0",
+    "three": "^0.178.0"
+  },
+  "keywords": ["three.js", "3d", "interactive", "emotion", "art", "visualization"],
+  "author": "AI Assistant",
+  "license": "MIT"
 }

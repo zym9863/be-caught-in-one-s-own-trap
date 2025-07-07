@@ -1,13 +1,55 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <title>作茧自缚 - 情感意象3D体验</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <div id="app"></div>
+    <!-- 启动界面 -->
+    <div id="startScreen" class="screen">
+      <div class="start-content">
+        <h1 class="title">作茧自缚</h1>
+        <p class="subtitle">一场关于情感的3D交互体验</p>
+        <button id="startButton" class="start-btn">开始体验</button>
+        <p class="tip">建议佩戴耳机，获得最佳体验</p>
+      </div>
+    </div>
+
+    <!-- 3D体验界面 -->
+    <div id="experienceScreen" class="screen hidden">
+      <canvas id="canvas"></canvas>
+      <div id="lyrics" class="lyrics"></div>
+      <div class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <div id="controls" class="controls">
+        <button id="pauseBtn" class="control-btn">⏸️</button>
+        <button id="volumeBtn" class="control-btn">🔊</button>
+      </div>
+    </div>
+
+    <!-- 回响墙界面 -->
+    <div id="echoScreen" class="screen hidden">
+      <div class="echo-content">
+        <h2 class="echo-title">回响空间</h2>
+        <p class="echo-subtitle">留下你的感受，与其他人的心声产生共鸣</p>
+        
+        <div id="echoWall" class="echo-wall"></div>
+        
+        <div class="input-section">
+          <textarea id="messageInput" placeholder="分享你的感受...（最多100字）" maxlength="100"></textarea>
+          <button id="submitMessage" class="submit-btn">投入回响</button>
+        </div>
+        
+        <button id="backToStart" class="back-btn">重新体验</button>
+      </div>
+    </div>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
